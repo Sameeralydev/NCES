@@ -1,0 +1,208 @@
+@import url('../App.css');
+
+/* 🔶 Top Bar */
+.topbar {
+    background: #C28E36;
+    padding: 8px 0;
+    font-family: 'Montserrat';
+    font-size: 14px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 3;
+    transition: transform 0.3s ease-in-out;
+}
+
+.topbar.hide {
+    transform: translateY(-100%);
+}
+
+.topbar-left {
+    color: #000;
+}
+
+.topbar-right a {
+    margin-left: 20px;
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.topbar-right a:hover {
+    text-decoration: underline;
+}
+
+/* 🔵 Main Navbar */
+.navbar_bg {
+    background: var(--blueColor);
+    position: fixed;
+    top: 37px;
+    width: 100%;
+    z-index: 2;
+    padding: 10px 0;
+    transition: transform 0.3s ease-in-out;
+    height: 11vh;
+}
+
+.navbar_bg.hide {
+    transform: translateY(-200%);
+}
+
+.navbar_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.homes {
+    text-decoration: none;
+}
+
+.lms_page {
+    text-decoration: none;
+    color: white;
+}
+
+.lms_page.active-link {
+    border-bottom: 1px solid var(--secondaryColor);
+}
+
+.lms_page:hover {
+    text-decoration: underline;
+    color: var(--secondaryColor);
+}
+
+.navbar_home {
+    background: var(--primaryColor);
+    border-radius: 50px;
+    padding: 7px 20px;
+    color: var(--whiteColor);
+    font-family: 'Montserrat';
+    font-size: 16px;
+}
+
+.navbar_link {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    color: var(--whiteColor);
+    font-family: 'Montserrat';
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navbar_link:hover {
+    text-decoration: underline;
+    color: var(--secondaryColor);
+}
+
+.navbar_icon {
+    color: var(--whiteColor);
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.dropdown_menu {
+    position: absolute;
+    top: 100%;
+    left: -30px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    padding: 8px 0;
+    margin-top: 5px;
+}
+
+.dropdown_item {
+    padding: 10px 20px;
+    color: #000;
+    text-decoration: none;
+    font-family: 'Montserrat';
+    font-size: 14px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown_item:hover {
+    background-color: var(--primaryColor);
+    color: var(--whiteColor);
+}
+
+/* 🔘 Admission Button */
+.navbar_btn {
+    border: 1px solid var(--whiteColor);
+    border-radius: 50px;
+    padding: 6px 8px 6px 20px;
+    font-family: 'Montserrat';
+    font-size: 13px;
+    display: flex;
+    gap: 8px;
+    background: #fff;
+    align-items: center;
+    color: var(--blueColor);
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar_btn:hover {
+    background-color: var(--primaryColor);
+    color: var(--whiteColor);
+    border: none;
+    transform: scale(1.05);
+}
+
+.navbar_circle {
+    border-radius: 50px;
+    background: var(--blueColor);
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar_circle_icon {
+    color: var(--whiteColor);
+    font-size: 16px;
+}
+
+.navbar_toggle {
+    color: var(--whiteColor);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* 🔁 Responsive Tweaks */
+@media (min-width: 1200px) and (max-width: 1400px) {
+    .navbar_link {
+        gap: 6px;
+        font-size: 14px;
+    }
+    .navbar_btn {
+        padding: 8px 10px 8px 20px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+    .navbar_link {
+        gap: 6px;
+        font-size: 13px;
+    }
+    .navbar_btn {
+        padding: 8px 10px 8px 10px;
+        font-size: 13px;
+    }
+    .navbar_home {
+        padding: 7px 20px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,107 @@
+@import url('../../../App.css');
+
+.parents_main {
+    position: relative;
+    margin-top: 100px;
+    padding-bottom: 60px;
+}
+
+.parents_section_title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    color: #351264;
+}
+
+.parents_nav_btn {
+    background: #351264;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+.parents_nav_btn:hover {
+    background: #351264;
+    transform: scale(1.1);
+}
+
+/* Card wrapper with 3D effect */
+.parents_card_wrapper {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px 25px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.4s, box-shadow 0.4s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.parents_card_wrapper:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Highlight active card */
+.active_card {
+    background: #351264;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Top stars section */
+.parents_card_top img {
+    width: 110px;
+    margin-bottom: 15px;
+}
+
+/* Review text */
+.parents_review {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* User info */
+.parents_user_info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.parents_user_img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+}
+
+.parents_user_details {
+    display: flex;
+    flex-direction: column;
+}
+
+.parents_user_name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: #351264;
+}
+
+.active_name {
+    color: #fff;
+}
+
+.parents_user_date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #6c6f87;
+    margin: 0;
+}

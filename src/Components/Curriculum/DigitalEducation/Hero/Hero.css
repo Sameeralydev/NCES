@@ -1,0 +1,15 @@
+@import url('../../../../App.css');
+
+.hero_dig_bg {
+    background-image: url("../../../../assets/images/curiculum/2.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    top: 15px;
+    height: 365px;
+    margin-top: 5.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}

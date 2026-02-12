@@ -1,0 +1,55 @@
+@import url('../../../../App.css');
+
+.rd-about-main{
+    font-family: 'Montserrat';
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--secondaryblueColor);
+    text-align: center;
+}
+
+.bg-rd-color{
+    background: #f0e2c8;
+}
+
+.rd-about-title{
+    width: max-content;
+    text-decoration: underline;
+    font-family: 'Montserrat';
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    z-index: 1;
+}
+
+.rd-about-desp{
+    width: 750px;
+    word-spacing: 2px;
+    font-family: 'RecoletaAlt';
+    text-align: center;
+    z-index: 1;
+}
+
+.rd-specs-title{
+    width: max-content;
+    text-decoration: underline;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    z-index: 1;
+}
+
+.rd-specs-list{
+    width: 750px;
+    font-family: 'RecoletaAlt';
+    text-align: left;
+    list-style-position: inside;
+    z-index: 1;
+}
+
+.rd-card:hover{
+    background: var(--secondaryblueColor);
+    color: white;
+}
