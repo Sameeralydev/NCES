@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import "./Professional.css";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 import Slider from "react-slick";
 import { smartactivity, counterData } from "../../../Data/pro";
 import Controllerleft from "../../../assets/images/slider_controller_left.png";
@@ -24,10 +23,7 @@ import {
 
 export const ProfessionalSection = () => {
   useEffect(() => {
-    AOS.init({
-      offset: 300,
-      duration: 1000,
-    });
+    initAos();
   }, []); // Run this effect only once when the component mounts
 
   // Custom Previous Arrow

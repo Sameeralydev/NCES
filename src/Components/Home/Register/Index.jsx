@@ -24,7 +24,7 @@ export const RegisterSection = () => {
           items3={["", "", "", "", "", "", "", "", "", "", ""]}
           trigger="auto"
           gravity={0.25}
-          particlesCount={15}
+          particlesCount={6}
         />
       </div>
     </div>

@@ -47,6 +47,7 @@ const FallingBlocks = ({
     if (!started) return;
 
     const { Engine, Render, World, Bodies, Runner, Mouse, MouseConstraint } = Matter;
+    let animationFrameId = null;
 
     const rect = containerRef.current.getBoundingClientRect();
     const width = rect.width;
@@ -134,13 +135,15 @@ const FallingBlocks = ({
         el.style.top = `${body.position.y}px`;
         el.style.transform = `translate(-50%, -50%) rotate(${body.angle}rad)`;
       });
-      Matter.Engine.update(engine);
-      requestAnimationFrame(update);
+      animationFrameId = requestAnimationFrame(update);
     };
 
     update();
 
     return () => {
+      if (animationFrameId) {
+        cancelAnimationFrame(animationFrameId);
+      }
       Render.stop(render);
       Runner.stop(runner);
       World.clear(engine.world);

@@ -6,20 +6,7 @@ import Rocket from "../../../assets/images/history_rocket.png";
 import News_water from "../../../assets/images/news_water.png";
 import News_bulb from "../../../assets/images/news_bulb.png";
 import Homework from "../../../assets/images/homework.png";
-// import slider1 from "../../../assets/images/slider1.JPG";
-// import slider2 from "../../../assets/images/slider2.JPG";
-// import slider4 from "../../../assets/images/slider4.JPG";
-// import slider1 from "../../../assets/images/1.png";
-// import slider2 from "../../../assets/images/2.png";
-// import slider3 from "../../../assets/images/3.png";
-// import slider4 from "../../../assets/images/4.png";
-// import slider5 from "../../../assets/images/5.png";
-// import slider6 from "../../../assets/images/6.png";
-// import slider7 from "../../../assets/images/7.png";
-import slider1 from "../../../assets/images/slider1.JPG";
-import slider2 from "../../../assets/images/slider2.JPG";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick";
@@ -27,10 +14,7 @@ import { MdArrowForward, MdArrowBack } from "react-icons/md";
 
 export const NewsSection = () => {
   useEffect(() => {
-    AOS.init({
-      offset: 300,
-      duration: 1000,
-    });
+    initAos();
   }, []);
 
   const [activeSlide, setActiveSlide] = useState(0);
@@ -57,11 +41,17 @@ export const NewsSection = () => {
 
   // 🔹 Temporary placeholder images (replace later with your real images)
   const sliderImages = [
-    { id: 1, image: slider1 },
-    { id: 2, image: slider2 },
+    {
+      id: 1,
+      image:
+        "https://images.pexels.com/photos/13198518/pexels-photo-13198518.jpeg?cs=srgb&dl=pexels-jessica-pope-201794940-13198518.jpg&fm=jpg",
+    },
+    {
+      id: 2,
+      image:
+        "https://images.pexels.com/photos/32467680/pexels-photo-32467680.jpeg?cs=srgb&dl=pexels-valmir-zanellato-1797268442-32467680.jpg&fm=jpg",
+    },
   ];
-
-  console.log('Slider Images:', sliderImages); // Debug log
 
   return (
     <div className="container-fluid news_main p-0">
@@ -184,8 +174,6 @@ export const NewsSection = () => {
                         left: 0,
                         zIndex: 0
                       }}
-                      onError={(e) => console.error('Image failed:', item.image)}
-                      onLoad={() => console.log('Image loaded:', item.image)}
                     />
                     <div className="d-flex flex-column gap-2 indicator_div">
                       {sliderImages.map((_, index) => (

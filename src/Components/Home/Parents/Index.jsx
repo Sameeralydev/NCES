@@ -1,8 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./Parents.css";
 import Slider from "react-slick";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { Testimonials } from "../../../Data/pro";
@@ -10,7 +9,7 @@ import { MdArrowForward, MdArrowBack } from "react-icons/md";
 
 export const ParentsSection = () => {
   useEffect(() => {
-    AOS.init({ offset: 300, duration: 1000 });
+    initAos();
   }, []);
 
   const [activeSlide, setActiveSlide] = useState(0);

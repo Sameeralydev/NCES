@@ -4,18 +4,14 @@ import Controllerleft from "../../../assets/images/slider_controller_left.png";
 import Controllerright from "../../../assets/images/slider_controller_right.png";
 import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { teamMembers } from "../../../Data/pro";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 export const TeacherSection = () => {
   useEffect(() => {
-    AOS.init({
-      offset: 300,
-      duration: 1000,
-    });
+    initAos();
   }, []); // Run this effect only once when the component mounts
 
   // Custom Previous Arrow

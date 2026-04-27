@@ -28,17 +28,13 @@ import Cur_brain from "../../../assets/images/cur_brain.png";
 import Cur_book from "../../../assets/images/cur_book.png";
 import Cur_world from "../../../assets/images/cur_world.png";
 import { messages, Curdata } from "../../../Data/pro";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 
 export const AboutSection = () => {
   const [activeMessage, setActiveMessage] = useState("Executive Director");
 
   useEffect(() => {
-    AOS.init({
-      offset: 300,
-      duration: 1000,
-    });
+    initAos();
   }, []); 
 
 return (

@@ -12,12 +12,12 @@ import Hero_ellipse from "../../../assets/images/hero_ellipse.png";
 import Hero_three from "../../../assets/images/hero_three.png";
 import About from "../../../assets/images/about_bg.png";
 import { MdArrowForward } from "react-icons/md";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
+import lenis from "../../../lib/lenis";
 
 export const HeroSection = () => {
   useEffect(() => {
-    AOS.init({ offset: 300, duration: 1000 });
+    initAos();
   }, []);
 
   const [modalOpen, setModalOpen] = useState(false);
@@ -44,10 +44,7 @@ export const HeroSection = () => {
   };
 
   const scrollByDistance = (distance) => {
-    window.scrollBy({
-      top: distance,
-      behavior: "smooth",
-    });
+    lenis.scrollTo(window.scrollY + distance);
   };
 
   return (

@@ -10,6 +10,7 @@ import { TeacherSection } from "../Components/Home/Teacher/Index";
 import { ProfessionalSection } from "../Components/Home/Professional/Index";
 import { FaWhatsappSquare } from "react-icons/fa";
 import Scroll from "../assets/images/scroll.png";
+import lenis from "../lib/lenis";
 
 export const Home = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -30,7 +31,7 @@ export const Home = () => {
 
   // Scroll to top function
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    lenis.scrollTo(0);
   };
 
   return (

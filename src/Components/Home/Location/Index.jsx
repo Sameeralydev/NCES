@@ -8,15 +8,11 @@ import Map_one from "../../../assets/images/map_one.png";
 import Map_two from "../../../assets/images/map_two.png";
 import Map_circle from "../../../assets/images/cur_circle.png";
 import Map_rocket from "../../../assets/images/about_rocket.png";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { initAos } from "../../../lib/aos";
 
 export const LocationSection = () => {
   useEffect(() => {
-    AOS.init({
-      offset: 300,
-      duration: 1000,
-    });
+    initAos();
   }, []);
 
   return (
